@@ -36,6 +36,10 @@ El artefacto serializado (`modelo_papa_yield.pkl`) encapsula el flujo de inferen
 * **Escalado de variables:** Normalización/estandarización mediante el escalador entrenado (`scaler`) antes de la inferencia.
 * **Métricas de evaluación:** El modelo reporta en interfaz los indicadores obtenidos durante la fase de prueba (`RMSE`, `MAE` y coeficiente de determinación `R²`).
 
+* **Topología de la red:** Perceptrón Multicapa (`MLP`) configurado con `[2]` capas ocultas (`[16, 8]` neuronas) y función de activación `[ReLU]` sobre el vector de características escalado (variables numéricas + codificación *One-Hot* de los 20 genotipos).
+
+![Arquitectura de SolanumPredict](assets/arquitectura_mlp.png)
+
 ---
 
 ## Estructura del Proyecto
