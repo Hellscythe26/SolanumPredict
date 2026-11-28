@@ -1,4 +1,5 @@
 # SolanumPredict
+**Link de acceso:** https://solanumpredict.streamlit.app/
 
 Aplicación web interactiva desarrollada en **Python** y **Streamlit** para la estimación y análisis del rendimiento total por planta en **20 genotipos de papa** (*Solanum tuberosum*), utilizando un modelo de **Perceptrón Multicapa (`MLP`)** con codificación **One-Hot Encoding (`OHE`)**.
 
